@@ -185,8 +185,8 @@ for(let n=1;n<=pdf.numPages;n++){const pg=await pdf.getPage(n),v0=pg.getViewport
 box.dataset.done=1}catch(e){box.textContent="Preview could not load here. Please use the Download button above."}}
 function openViewer(){document.getElementById("rm").classList.add("open");document.body.style.overflow="hidden";renderPdf()}
 function closeViewer(){document.getElementById("rm").classList.remove("open");document.body.style.overflow=""}
-function saveResume(){const blob=resumeBlob();if(DL){DL.save({filename:"Atharva_Sonawane_Resume.pdf",data:blob}).catch(()=>{});return}
-const url=URL.createObjectURL(blob),l=document.createElement("a");l.href=url;l.download="Atharva_Sonawane_Resume.pdf";document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)}
+function saveResume(){const blob=resumeBlob();if(DL){DL.save({filename:"Atharva_Sonawane_Data_Science_CV.pdf",data:blob}).catch(()=>{});return}
+const url=URL.createObjectURL(blob),l=document.createElement("a");l.href=url;l.download="Atharva_Sonawane_Data_Science_CV.pdf";document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)}
 function setMenu(o){document.getElementById("ddm").classList.toggle("open",o);document.getElementById("ddb").setAttribute("aria-expanded",o)}
 document.addEventListener("click",e=>{const t=e.target;
 if(t.closest("#ddb")){setMenu(!document.getElementById("ddm").classList.contains("open"));return}
